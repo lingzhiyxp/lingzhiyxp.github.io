@@ -44,6 +44,7 @@ absolute (`/assets/...`), which only resolve when served from a root.
 | `badge--icml`      | ICML           |
 | `badge--iclr`      | ICLR           |
 | `badge--tifs`      | IEEE TIFS      |
+| `badge--tmlr`      | TMLR           |
 
 To add a venue, add one line to `style.css` (`.badge--neurips { color: var(--badge-neurips); }`)
 plus a `--badge-neurips` value in both `:root` and the dark-mode block.

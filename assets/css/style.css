@@ -47,6 +47,7 @@
   --badge-iclr: var(--badge-color);
   --badge-tifs: var(--badge-color);
   --badge-neurips: var(--badge-color);
+  --badge-tmlr: var(--badge-color);
   --badge-default: var(--badge-color);
 }
 
@@ -623,6 +624,7 @@ h1 {
 .badge--iclr     { color: var(--badge-iclr); }
 .badge--tifs     { color: var(--badge-tifs); }
 .badge--neurips  { color: var(--badge-neurips); }
+.badge--tmlr     { color: var(--badge-tmlr); }
 
 .entry-title {
   margin: 0.25rem 0 0;
